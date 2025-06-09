@@ -28,3 +28,4 @@ nvm use node          # 해당 버전 사용
 nvm alias default node  # 기본 버전으로 설정
 ```
 
+
