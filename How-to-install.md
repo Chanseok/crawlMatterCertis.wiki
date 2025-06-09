@@ -8,6 +8,9 @@ npm run build # 빌드하기
 npm run dev # 실행하기
 ```
 
+### DB 가져오기
+25-06-09까지 크로링한 데이터는 '로컬DB'탭의 엑셀가져오기 기능을 이용해서 /documents 폴더에 있는 엑셀을 선택하시면 가져오실 수 있습니다
+
 ## 환경 - prerequisites 
 * git
 * (nvm &) node
